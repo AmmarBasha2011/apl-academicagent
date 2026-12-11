@@ -1,0 +1,20 @@
+{
+  "name": "academicagent",
+  "package": "academicagent",
+  "version": "1.0.0",
+  "title": "مكتبة academicagent للغة APL",
+  "description": "مكتبة academicagent للغة APL. كلمات عربية للغة APL تلف حزمة academicagent.",
+  "entry": "academicagent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "academicagent"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "academicagent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-academicagent"
+}
