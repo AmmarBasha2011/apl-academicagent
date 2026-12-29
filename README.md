@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة academicagent للغة APL
 
 مكتبة academicagent للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `academicagent`.
